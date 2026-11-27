@@ -1,0 +1,14 @@
+# The competition kit and its tarball are reference material, not part of the entry.
+# (The grader counts every committed byte towards the 1 MiB cap, so the ~19 MB
+# kit tarball and the unpacked kit must never be committed.)
+png-squeeze-01-run-20261127-kit/
+kit.tar.gz
+
+# Local test runs and scratch output.
+out-test/
+out-test2/
+out/
+
+# Transcripts and usage exports are handled outside this repository.
+transcripts.tar.gz
+*.jsonl
